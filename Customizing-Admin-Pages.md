@@ -37,7 +37,7 @@ When it comes to actual creation of the form,the required attributes per input a
 * `title` - will be the same as the table column name(with exception to relationship fields)
     * title names are not so direct if the form field corresponds to model relationships. They all, however, follow the same formula
         * `currenttablename_relationshiptypename_othertablename_relationship`
-        * E.g. In order to display a dropdown of users to set as the current post's author, you would set a relationship where post _belongs to_ a user. The corresponding field title would be: `posts_belongs_to_user_relationship`
+        * E.g. In order to display a dropdown of users to set as the current post's author, you would set a relationship where post _belongs to_ a user. The corresponding field title would be: `posts_belongsto_user_relationship`
             * Now comes the difference between plural and singular naming. As of Voyager 1.0, table names _must_ be pluralized. Something that will be fixed in future versions. So given that the current model will always appear first in the title, the first table name in the formula will be plural. Next is the relationship name. This is of course, interchangeable with the other possible relationships. Now I cannot confirm this as of writing this documentation, but the other relating table will be singular or plural _depending on the name you gave the laravel model file_. In my case, I related posts to the `App\User` model - despite the table name being plural. (This is just by normal MVC convention of keeping model names singular). So until I can firmly confirm this is how the naming is resolved, I would experiment further with how relationship field naming is done.
 
 
