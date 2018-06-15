@@ -16,4 +16,4 @@ As said the site will host tutorials, but will also host curated guides to help 
     * This custom field is mainly to allow for a better user experience in ordering tutorials within a guide
 * (Potentially) Help/propose an update that will allow Voyager's media input to allow uploads and selection from their media manager - rather than through the current OS's native file upload.
 
-This is not the final list. It will most definitely grow and change over time as new features show arise.
+This is not the final list. It will most definitely grow and change over time as new features arise.
