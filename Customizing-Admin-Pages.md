@@ -15,7 +15,7 @@ where `slug-name` is the slug that you assigned to one of your database tables (
     * `content` - where your form will go
     * `javascript` - for special form field javascript logic such as slugify and date time pickers. jQuery is available within this section.
 1. Within these views, there are variables available for you to use that pertain to the current form.
-    * `$dataTypeContent`
+    * `$dataTypeContent` - if you are currently editing an existing record, this will be an instance of the current model. In other words, the current database record. All fields you defined within the record will be available
     * `$dataType` - holds __all__ the information regarding the current model. Meaning bread configuration for each table column, display names, etc
         * The object has the following fields
             * `browseRows` [_Array of DataRow objects_] - all _fields/table columns_ that you gave __browse__ permissions.
