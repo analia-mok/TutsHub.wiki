@@ -4,6 +4,7 @@ All voyager admin views are easily overidable.
 * [Overriding a BREAD View](###View-Overriding)
 * [Available Sections](###Layout-Sections)
 * [Data Available in the View](###Available-Data)
+* [Field Markup](###Field-Markup)
 * [Voyager-specific HTML Attributes](###Special-Attributes)
 * [JavaScript Snippets](###Javascript-Snippets)
 
@@ -39,7 +40,8 @@ Within these views, there are variables available for you to use that pertain to
             * `type` - how the field will be rendered / appear on the edit screen (such as a dropdown or text field)
             * `display_name` - the display name set in the BREAD configuration
 
-When it comes to actual creation of the form,the required attributes per input are standard fare. 
+### Field Markup
+When it comes to the form and form field markup, the required attributes per input are standard fare. 
 * `type` (if the form field you're using typically uses a type attribute)
 * `title` - will be the same as the table column name (with exception to relationship fields)
     * title names are not so direct if the form field is a `relationship` field. They all, however, follow the same formula
