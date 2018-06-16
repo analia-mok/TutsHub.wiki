@@ -1,4 +1,11 @@
-Voyager does allow for each overriding of its BREAD views. 
+All voyager admin views are easily overidable.
+
+## Contents
+* [Overriding a BREAD View](###View-Overriding)
+* [Available Sections](###Layout-Sections)
+* [Data Available in the View](###Available-Data)
+* [Voyager-specific HTML Attributes](###Special-Attributes)
+* [JavaScript Snippets](###Javascript-Snippets)
 
 ### View Overriding
 * Within your `resources/views` folder, add the following folder structure: `resources/views/vendor/voyager/slug-name` 
