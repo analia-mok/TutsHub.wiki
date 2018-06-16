@@ -2,7 +2,7 @@ All voyager admin views are easily overidable.
 
 ## Contents
 * [Overriding a BREAD View](###View-Overriding)
-* [Available Sections](###Layout-Sections)
+* [Available Blade Sections](###Layout-Sections)
 * [Data Available in the View](###Available-Data)
 * [Field Markup](###Field-Markup)
 * [Voyager-specific HTML Attributes](###Special-Attributes)
@@ -20,7 +20,7 @@ To avoid having to create your own overriding controller (something that will be
 
 _Also_ worth noting is that bootstrap 3 classes are available to use
 
-### Layout Sections
+### Blade Sections
 There are __5 sections__ available for you to override
 * `page_title` - accepts one argument to use for `title` innerHtml
 * `css` - special styles for this form specifically
