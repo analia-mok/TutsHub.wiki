@@ -11,6 +11,7 @@ As said the site will host tutorials, but will also host curated guides to help 
 ## Goals / Things that Will Be Added At Some Point
 * **[Continuous]** Document how to fully customize Voyager's admin pages.
     * I will make note if it at a certain point, I'm customizing the admin so much that I might as well be using a different solution or make my own.
+    * As I improve and fill out this documentation, I will also be contributing this documentation to The Control Group when I deem it to be thorough and easily readable to all audiences. 
 * Search functionality (whether it will be through [Scout](https://laravel.com/docs/5.6/scout) or a very watered-down approach that gets the job done)
 * Custom Drag n' Drop field to use in model forms
     * This custom field is mainly to allow for a better user experience in ordering tutorials within a guide
